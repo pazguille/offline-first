@@ -946,6 +946,8 @@ See the [Mozilla MakeDrive Wiki page](https://wiki.mozilla.org/Webmaker/MakeDriv
 
 [Soundslice](https://www.soundslice.com/): Learn and teach music better with interactive notation with [offline mode](https://www.soundslice.com/blog/29/introducing-soundslice-offline-mode/).
 
+[Play Color by Number](https://playcolorbynumber.com/): Zero-upload browser coloring, Perler bead pattern maker, and printable worksheet studio running client-side OKLab color quantization and shared-arc SVG tracing with offline PDF export.
+
 ## Who to Follow
 - [Matthew Riley](https://github.com/tofumatt): Works at mozilla, creator of localForage (localstroage, IndexedDb and WebSQL Wrapper)
 - [Jake Archibald](https://github.com/jakearchibald): Self described service worker fanatic, works at google helping make offline web apps a thing.
